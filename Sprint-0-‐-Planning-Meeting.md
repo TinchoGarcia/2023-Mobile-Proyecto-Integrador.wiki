@@ -1,4 +1,4 @@
-Sprint 0 - Plannig Meeting
+Sprint 0 - Planning Meeting
 
 Fecha: 30/08/2023
 
