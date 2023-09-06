@@ -18,3 +18,16 @@ Fecha: 30/08/2023
 *Llevada a cabo la creación de diferentes Historias de Usuario o "users stories" las cuales cada una abarca una serie de tareas, o "Task".
 
 *La APP estará enfocada en usuarios ya registrados en la firma, y de forma opcional tendrán una sección para Registrarse.
+
+
+
+
+Fecha: 05/09/2023
+
+*Realizamos entrega de la actividad propuesta para el sprint 0 en conjunto completando los links solicitados con nuestros usuarios de GitHub*
+
+*Realizamos la Lectura general de objetivos para el Sprint 1*
+
+*Conversación sobre posible subdivisión del equipo para el óptimo desarrollo de la actividades, comunicando las fortalezas y debilidades de cada integrante*
+
+*Pendiente para próxima Planning meeting: modificación de maquetado de Figma según lo solicitado en el nuevo sprint, presentación de diagramas, consultar en clase sobre la navegabilidad propuesta en uno de los ítems y ordenamiento de prioridades.*
