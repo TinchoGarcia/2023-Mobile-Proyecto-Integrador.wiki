@@ -9,3 +9,15 @@ Fecha: 12/09/2023
 *Vemos algunas posibilidades de Figma para trabajar con Navegabilidad y analizamos opciones de diseño.
 
 *Acordamos tener la esquematización básica para poder avanzar con las pantallas en *.xml y la lógica en *.Java.
+
+------------------------------------------------------------------------------------------------------------------
+
+Sprint 1 - Daily Meeting / Documentación 
+
+*Reunión del Proyecto evocada a la documentación.
+
+*Se actualizaron y optimizaron los diagramas de Entidad Relación y Modelo Relacional.
+
+*Se diseño la lógica a implementar en el proyecto.
+
+*Análisis de modelo de negocio evocado a público mobile.
