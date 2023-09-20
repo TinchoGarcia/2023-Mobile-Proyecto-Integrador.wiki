@@ -21,3 +21,15 @@ Sprint 1 - Daily Meeting / Documentación
 *Se diseño la lógica a implementar en el proyecto.
 
 *Análisis de modelo de negocio evocado a público mobile.
+
+------------------------------------------------------------------------------------------------------------------
+
+Sprint 1 - Daily Meeting / Maquetación
+
+Fecha: 19/09/2023
+
+*Reunión de proyecto evocada a la Maquetación.
+
+*Seguimos maquetando pantallas (en Figma, previendo que comenzaremos brevemente en Android Studio para hacer la navegabilidad)
+
+*Reducimos requerimientos, acotando a requerimientos mínimos.
