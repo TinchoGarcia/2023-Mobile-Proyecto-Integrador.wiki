@@ -33,3 +33,17 @@ Fecha: 19/09/2023
 *Seguimos maquetando pantallas (en Figma, previendo que comenzaremos brevemente en Android Studio para hacer la navegabilidad)
 
 *Reducimos requerimientos, acotando a requerimientos mínimos.
+
+------------------------------------------------------------------------------------------------------------------
+
+Sprint 1 - Daily Meeting / General
+
+Fecha: 26/09/2023
+
+*Subimos la primera Rama con la Primera Activity.
+
+*Organización de orden de ramas.
+
+*Aclaramos las tareas que faltán terminar (Script de base de Datos en SQL Lite).
+
+*Aclaramos conceptos básicos de Testing.
