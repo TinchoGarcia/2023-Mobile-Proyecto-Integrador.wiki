@@ -36,6 +36,22 @@ Fecha: 19/09/2023
 
 ------------------------------------------------------------------------------------------------------------------
 
+Sprint 1- Daily Meeting /Maquetación
+
+Fecha  25/09/2023:
+
+*Reunión de proyecto enfocada a la diagramación.
+
+*Se definen qué pantallas y qué nombres tendrán cada una para ir definiendo la navegación.
+
+*Se definen qué pantallas diagramarán y codificará cada miembro del equipo.
+
+*Se define el orden de quién codificará primero.
+
+*Sumamos la Activity de Contacto.
+
+------------------------------------------------------------------------------------------------------------------
+
 Sprint 1 - Daily Meeting / General
 
 Fecha: 26/09/2023
@@ -44,6 +60,6 @@ Fecha: 26/09/2023
 
 *Organización de orden de ramas.
 
-*Aclaramos las tareas que faltán terminar (Script de base de Datos en SQL Lite).
+*Aclaramos las tareas que faltan terminar (Script de base de Datos en SQL Lite).
 
 *Aclaramos conceptos básicos de Testing.
