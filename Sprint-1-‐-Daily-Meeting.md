@@ -63,3 +63,20 @@ Fecha: 26/09/2023
 *Aclaramos las tareas que faltan terminar (Script de base de Datos en SQL Lite).
 
 *Aclaramos conceptos básicos de Testing.
+
+
+------------------------------------------------------------------------------------------------------------------
+
+Sprint 1 - Daily Meeting / Cierre de Sprint
+
+Fecha: 29/09/2023
+
+*Realizamos merge con rama Feature /Avalos, Carrascal y Garcia
+
+*Creamos la navegabilidad de todas las pestañas requeridas para el correcto funcionamiento de la app.
+
+*Realizamos correcciones y errores presentados al mergear todas las ramas.
+
+*Modificaciones en el proyecto, trabajando sobre rama Feature para la correcta estetica.
+
+*Determinamos las acciones para el nuevo sprint en la parte de navegabilidad y funcionalidad, requeridas y acordes a la estética de nuestra app.
