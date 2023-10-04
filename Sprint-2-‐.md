@@ -1,0 +1,11 @@
+Sprint 2 - Planning Meeting / Apertura de Sprint
+
+Fecha: 03/10/2023
+
+*Reorganización del equipo.
+
+*Analisis de requerimientos del Sprint para actualizar el product backlog del proyecto.
+
+*Plan para pulir las diferentes activitys, corrección de errores, propuesta de mejoras estéticas y adición de lógica correspondiente. 
+
+*Reafirmación de modelo de negocio, repasando el "Happy path" y las diferentes alternativas.
