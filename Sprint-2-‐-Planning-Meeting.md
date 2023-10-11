@@ -9,3 +9,13 @@ Fecha: 03/10/2023
 *Plan para pulir las diferentes activitys, corrección de errores, propuesta de mejoras estéticas y adición de lógica correspondiente. 
 
 *Reafirmación de modelo de negocio, repasando el "Happy path" y las diferentes alternativas.
+
+------------------------------------------------------------------------------------------------------------------
+
+Sprint 2 - Planning Meeting / Avances de tareas
+
+Fecha: 10/10/2023
+
+*Repaso de tareas para cumplimentar en el Sprint definidas en la Meeting anterior.
+
+*Comunicación sobre avances de cada tarea.
