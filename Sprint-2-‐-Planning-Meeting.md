@@ -19,3 +19,11 @@ Fecha: 10/10/2023
 *Repaso de tareas para cumplimentar en el Sprint definidas en la Meeting anterior.
 
 *Comunicación sobre avances de cada tarea.
+
+------------------------------------------------------------------------------------------------------------------
+
+Sprint 2 - Planning Meeting / Avances de tareas
+
+Fecha: 17/10/2023
+
+*Comunicación sobre avances de cada tarea.
