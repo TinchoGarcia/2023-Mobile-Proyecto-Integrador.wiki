@@ -12,7 +12,7 @@ Fecha: 03/10/2023
 
 ------------------------------------------------------------------------------------------------------------------
 
-Sprint 2 - Planning Meeting / Avances de tareas
+Sprint 2 - Daily Meeting / Avances de tareas
 
 Fecha: 10/10/2023
 
@@ -22,7 +22,7 @@ Fecha: 10/10/2023
 
 ------------------------------------------------------------------------------------------------------------------
 
-Sprint 2 - Planning Meeting / Avances de tareas
+Sprint 2 - Daily  Meeting / Avances de tareas
 
 Fecha: 17/10/2023
 
@@ -30,7 +30,7 @@ Fecha: 17/10/2023
 
 ------------------------------------------------------------------------------------------------------------------
 
-Sprint 2 - Planning Meeting / Avances de tareas
+Sprint 2 - Daily Meeting / Avances de tareas
 
 Fecha: 24/10/2023
 
