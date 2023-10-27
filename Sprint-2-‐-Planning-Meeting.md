@@ -27,3 +27,20 @@ Sprint 2 - Planning Meeting / Avances de tareas
 Fecha: 17/10/2023
 
 *Comunicación sobre avances de cada tarea.
+
+------------------------------------------------------------------------------------------------------------------
+
+Sprint 2 - Planning Meeting / Avances de tareas
+
+Fecha: 24/10/2023
+
+*Muestra de avances de conexión con la Db.
+
+*Comunicación y distribución de tareas de tareas restantes referidas al código.
+
+*Organización para la elaboración del Video sobre Testing.
+
+*Organización de tiempos restantes para elaborar video de presentación final.
+
+*Organización para la preparación del video sobre accesibilidad.
+
