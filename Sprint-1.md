@@ -1,4 +1,4 @@
-Sprint 1 - Daily Meeting
+Sprint 1 - Planning Meeting
 
 Fecha: 12/09/2023
 
