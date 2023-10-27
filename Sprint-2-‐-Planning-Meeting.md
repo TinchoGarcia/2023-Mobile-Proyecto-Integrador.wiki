@@ -36,6 +36,8 @@ Fecha: 24/10/2023
 
 *Muestra de avances de conexión con la Db.
 
+*Análisis de requerimientos cumplidos y por cumplir.
+
 *Comunicación y distribución de tareas de tareas restantes referidas al código.
 
 *Organización para la elaboración del Video sobre Testing.
@@ -43,4 +45,3 @@ Fecha: 24/10/2023
 *Organización de tiempos restantes para elaborar video de presentación final.
 
 *Organización para la preparación del video sobre accesibilidad.
-
