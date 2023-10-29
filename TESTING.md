@@ -5,3 +5,7 @@ Para acceder a la planificación de los casos de prueba visitar el siguiente enl
 Para acceder a los casos de prueba del sitio saucedemo.com ingresar a la siguiente carpeta de google drive:
 
 https://drive.google.com/drive/folders/1qaFqVnYEeIPG5AR51Iy7auPPjZMHP2pb?usp=drive_link
+
+Video de accesibilidad:
+
+https://youtu.be/UL71b50WkJc?si=cKMCk6ZHT9SH65MD
