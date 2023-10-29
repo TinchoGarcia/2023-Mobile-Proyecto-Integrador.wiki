@@ -50,9 +50,9 @@ Fecha: 24/10/2023
 
 Sprint 2  - REVIEW MEETING 25/10/23 - Muestra funcional de la app a los Stakeholders (Docentes de la cátedra)
 
-Se presenta a los Stakeholders los avances de la aplicación (MVP), de la app mobile de Hotel California con las funcionalidades logradas y se explica el funcionamiento general del proyecto y se explica en detalle consultas que realizan los Stakeholders, como por ejemplo: 
+Se presenta a los Stakeholders los avances de la aplicación mobile del Hotel California (MVP) con las funcionalidades logradas y se explica el funcionamiento general de la misma.
+Se realiza un recorrido completo por las distintas pantallas / activities que componen la aplicación. 
+Se responden consultas que realizan los Stakeholders, como por ejemplo: 
 - Qué tipo de usuarios pueden ingresar => Solo nuevos clientes del Hotel. 
 - Como se da de baja un usuario? => Los usuarios no se eliminan sino que se cambian a usuarios inactivos.
-- Accesibilidad: Se dejan textos de ayuda sobre los campos que el usuario debe completar.  
-
-
+- Accesibilidad: Se dejan textos de ayuda sobre los campos que el usuario debe completar.
